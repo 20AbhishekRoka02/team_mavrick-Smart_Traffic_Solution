@@ -1,0 +1,7 @@
+# MAVERICK — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+ultralytics>=8.0.0    # YOLOv8 (includes torch)
+opencv-python>=4.8.0  # Video capture + display
+numpy>=1.24.0         # Array ops
+requests>=2.31.0      # For Django API calls (Day 4 integration)
